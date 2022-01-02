@@ -44,9 +44,9 @@ Did Not Finish:
 
 
 # UI/Storyboard Sketches
-![](https://github.com/UIOWAjohnsonhj/selt_2021_proj_06/blob/ellie3/final-1%203.jpg)
-![](https://github.com/UIOWAjohnsonhj/selt_2021_proj_06/blob/ellie3/final-2%203.jpg)
-![](https://github.com/UIOWAjohnsonhj/selt_2021_proj_06/blob/ellie3/final-3%203.jpg)
+![](https://github.com/ellieko/nursemed/blob/main/sketches/low-fi_sprint3.jpeg)
+![](https://github.com/ellieko/nursemed/blob/main/sketches/low-fi_sprint3'.jpeg)
+![](https://github.com/ellieko/nursemed/blob/main/sketches/low-fi_sprint3''.jpeg)
 
 # Short Summary
 
