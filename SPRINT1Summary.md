@@ -8,7 +8,7 @@ Our MVP for the first sprint is CRUD complete for Student model
 
 # UI/Storyboard Sketches
 
-![](https://github.com/ellieko/nursemed/blob/main/low-fi_sprint1.jpeg)
+![](https://github.com/ellieko/nursemed/blob/main/sketches/low-fi_sprint1.jpeg)
 
 # Short Summary
 
