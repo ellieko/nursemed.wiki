@@ -36,9 +36,9 @@ Still in Progress:
 
 # UI/Storyboard Sketches
 
-![](https://github.com/ellieko/nursemed/blob/main/low-fi_sprint2.jpeg)
+![](https://github.com/ellieko/nursemed/blob/main/sketches/low-fi_sprint2.jpeg)
 
-![](https://github.com/ellieko/nursemed/blob/main/low-fi_sprint2'.png)
+![](https://github.com/ellieko/nursemed/blob/main/sketches/low-fi_sprint2'.png)
 
 # Short Summary
 
